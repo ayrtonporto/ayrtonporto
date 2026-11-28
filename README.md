@@ -19,9 +19,7 @@
 
 **Licenciatura in Mathematical Sciences** — UNICEN, Argentina &nbsp;·&nbsp; GPA **9.41/10.00** &nbsp;·&nbsp; 5-year degree ≡ B.S. + M.S.
 
-I work on **autoformalization**: translating human-written proofs into machine-checkable Lean 4 code using large language models, and measuring whether those translations preserve logical meaning.
-
-**Apart Research Fellow** — Secure Program Synthesis Fellowship (2026)
+Research engineer in formal methods and verifier-backed AI. Lean 4, Coq/Rocq, Z3, Python. Apart Research Fellow.
 
 ---
 
