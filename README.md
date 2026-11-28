@@ -27,7 +27,7 @@ Mathematician and research engineer building verifier-backed AI systems for auto
 <table align="center">
 <tr>
   <td align="center" width="104">
-    <img src="./assets/lean-logo.svg" width="82" height="48" alt="Lean 4 logo" /><br/>
+    <img src="./assets/lean-logo-card.svg" width="82" height="48" alt="Lean 4 logo" /><br/>
     <sub>Lean 4</sub>
   </td>
   <td align="center" width="104">
