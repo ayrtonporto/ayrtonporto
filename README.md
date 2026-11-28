@@ -101,10 +101,10 @@ Mathematician and research engineer building verifier-backed AI systems for auto
 <a href="https://arxiv.org/abs/2608.14669"><img src="https://img.shields.io/badge/Preprint-arXiv-b31b1b" alt="arXiv preprint" /></a>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ayrtonporto/verified-mechanism">Verified Mechanisms</a></h3>
-<p>Lean-gated proof-agent experiments with compiler-driven repair and verifier-backed scoring for formal reasoning workflows.</p>
-<a href="https://github.com/ayrtonporto/verified-mechanism"><img src="https://img.shields.io/badge/Lean_4-verified-0f766e" alt="Lean 4 verified" /></a>
-<a href="https://github.com/ayrtonporto/verified-mechanism"><img src="https://img.shields.io/badge/GitHub-repository-181717?logo=github" alt="GitHub repository" /></a>
+<h3>State-Based Axioms</h3>
+<p>Formalization of a large, quarterly versioned, and densely cross-referenced rule system. The project begins with an explicit dependency graph and builds a formal layer for consistency analysis and theorem proving.</p>
+<img src="https://img.shields.io/badge/Formal_methods-active-0f766e" alt="Active formal-methods project" />
+<img src="https://img.shields.io/badge/Knowledge_representation-rule_system-6f42c1" alt="Rule-system knowledge representation" />
 </td>
 </tr>
 <tr>
@@ -129,7 +129,6 @@ Mathematician and research engineer building verifier-backed AI systems for auto
 <summary><strong>Additional Research & Engineering ↓</strong></summary>
 <br/>
 
-- **State-Based Axioms** — Formalization of a large, versioned, and densely cross-referenced rule system, beginning with its dependency graph.
 - **Applied Formalization & Verification** — Industrial specifications and solver obligations for commercial Solidity and Rust systems using Certora, Halmos, SMTChecker, and Z3.
 
 </details>
