@@ -1,0 +1,173 @@
+% !TEX program = xelatex
+% Public research-engineering CV. Target-specific masters remain unchanged.
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=0.7in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xurl}
+\usepackage{xcolor}
+\usepackage{titlesec}
+
+\definecolor{accent}{HTML}{1F2833}
+\definecolor{link}{HTML}{1A4F8A}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=link,
+  urlcolor=link,
+  citecolor=link,
+  pdfauthor={Ayrton Porto},
+  pdftitle={Ayrton Porto --- Research Engineer},
+  pdfsubject={Research engineering, autoformalization, formal methods and verifier-backed AI},
+  pdfkeywords={research engineer, autoformalization, formal verification, Lean 4, Coq, Rocq,
+    Z3, theorem proving, proof assistants, neuro-symbolic AI, benchmark design,
+    evaluation, knowledge representation, program synthesis, Python, FastAPI,
+    large language models, LLM systems, smart contract verification},
+  pdfcreator={XeLaTeX},
+  pdflang={en-US}
+}
+
+\setlist{nosep,leftmargin=1.15em,itemsep=0.15ex,parsep=0.1ex}
+\setlist[itemize]{label=---}
+\titleformat{\section}
+  {\normalfont\large\bfseries\color{accent}}{}{0em}{}
+  [\vspace{-0.65em}\rule{\textwidth}{0.4pt}]
+\titlespacing{\section}{0pt}{0.75em}{0.35em}
+
+\pagestyle{empty}
+\setlength{\parskip}{0.2em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{3em}
+\urlstyle{same}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Ayrton Porto}\\[0.2em]
+  {\normalsize Research Engineer $\cdot$ Formal Methods $\cdot$ Verifier-Backed AI}\\[0.35em]
+  {\footnotesize
+    \href{mailto:ayrporto@gmail.com}{ayrporto@gmail.com}
+    \hspace{1.1em}
+    \href{https://ayrtonporto.github.io}{ayrtonporto.github.io}
+    \\[0.2em]
+    \href{https://github.com/ayrtonporto}{github.com/ayrtonporto}
+    \hspace{1.1em}
+    \href{https://www.linkedin.com/in/ayrporto/}{linkedin.com/in/ayrporto}
+  }
+\end{center}
+
+\section{Summary}
+
+Mathematician and research engineer building verifier-backed AI systems for
+autoformalization, evaluation, and applied formal verification. I combine Lean~4,
+Coq/Rocq, Z3, LLM tool orchestration, and Python systems, with industrial experience
+formalizing and verifying commercial Web3 software. Open to relocation.
+
+\section{Selected Research and Engineering}
+
+\textbf{AViD Journal} --- Autoformalization and Novelty-Verification Pipeline \hfill 2025--Present\\
+\textit{Independent research project --- deployed
+(\href{https://avidjournal.com.ar}{avidjournal.com.ar})}
+\begin{itemize}
+  \item Built an end-to-end system that formalizes mathematical papers in \textbf{Lean~4}
+        and checks them against Mathlib for existence, non-triviality, and structural
+        proof-distance.
+  \item Integrated paper ingestion, LLM-based formalization, proof checking, and
+        evaluation in a modular Python backend with \textbf{FastAPI} and SSE streaming.
+  \item Investigate formalization failures and distinguish type-checking success from
+        fidelity to the source statement.
+\end{itemize}
+
+\vspace{0.2em}
+\textbf{Applied Formalization and Verification} --- Nodo Serrano \hfill Sep--Nov 2026\\
+\textit{Contract engagement; end client confidential}
+\begin{itemize}
+  \item Translated properties of commercial \textbf{Solidity} and \textbf{Rust} smart
+        contracts into executable specifications and solver obligations.
+  \item Used \textbf{Certora} (CVL), \textbf{Halmos}, the Solidity \textbf{SMTChecker},
+        and \textbf{Z3} to check properties against real verification tools.
+  \item Used LLM assistance to generate Z3 obligations, then audited every translation
+        against the intended property and the solver instead of trusting model output.
+\end{itemize}
+
+\vspace{0.2em}
+\textbf{BabelBench} --- Cross-Paradigm Proof-Translation Benchmark \hfill 2026--Present\\
+\textit{Apart Research --- Secure Program Synthesis Fellowship}
+\begin{itemize}
+  \item Measures whether language models preserve logical meaning when translating
+        theorems across \textbf{Lean~4, Coq, TLA+, and Dafny}.
+  \item Designed fidelity metrics checked by the real proof verifiers and \textbf{Z3},
+        without using a language model as judge.
+  \item Responsible for fidelity-metric design within a mentored international
+        research collaboration.
+\end{itemize}
+
+\vspace{0.2em}
+\textbf{State-Based Axioms} --- Formalization of a Large Rule System \hfill 2026--Present\\
+\textit{Independent project --- Magic: The Gathering Comprehensive Rules}
+\begin{itemize}
+  \item Formalizing a large, quarterly-versioned corpus of densely cross-referenced,
+        adversarially precise natural-language rules.
+  \item Built the rule dependency graph first to make the system's structure explicit;
+        now adding the formalization layer on top of it.
+  \item Target results: prove new theorems about the rule system and establish its
+        internal consistency.
+\end{itemize}
+
+\vspace{0.2em}
+\textbf{ManaProof} --- Data-Driven Product, Founder \hfill 2024--Present
+\begin{itemize}
+  \item Built and operate a data pipeline over large-scale card statistics; shipped
+        250+ automated decklists.
+  \item Shipped a supplier-facing card scanner and Supabase-backed application used
+        by partners to match stock against demand.
+  \item \href{https://github.com/ayrtonporto/manaproof}{GitHub: ayrtonporto/manaproof}
+\end{itemize}
+
+\newpage
+\section{Experience}
+
+\textbf{Apart Research} --- Fellow Researcher \hfill 2026--Present\\
+\textit{Secure Program Synthesis Fellowship $\cdot$ International collaboration}\\
+Formal-methods research on cross-system proof translation and verifier-backed
+fidelity evaluation.\par
+
+\vspace{0.2em}
+\textbf{Nodo Serrano} --- Researcher \hfill Sep 2025--Present\\
+Ongoing research collaboration; completed a Sep--Nov 2026 contract engagement
+formalizing and verifying Solidity and Rust smart contracts.\par
+
+\vspace{0.2em}
+\textbf{Teaching Assistant --- UNICEN} \hfill 2023--Present\\
+Graduate TA (2026--Present); undergraduate TA (2023--2025). Courses: Discrete
+Mathematics, Linear Algebra, Calculus I.
+
+\section{Education}
+
+\textbf{UNICEN} --- Licenciatura en Ciencias Matem\'{a}ticas \hfill 2020--2025\\
+GPA: \textbf{9.41/10.00}. Five-year degree, equivalent to a combined BSc + MSc.\\
+Thesis: \textit{Priestley Duality for Bounded Distributive Lattices with Normal Operators}.
+
+\section{Publication}
+
+Ayrton Porto. ``Beyond Correctness: Toward Automated Novelty Verification with Lean~4.''
+\href{https://arxiv.org/abs/2608.14669}{arXiv:2608.14669} [cs.AI], 2026.
+
+\section{Technical Skills}
+
+\textbf{Formal methods:} Lean~4, Coq/Rocq, Z3, TLA+, Dafny, theorem proving, formal specification.\\
+\textbf{Research engineering:} benchmark and evaluation design, failure analysis, verifier-backed metrics.\\
+\textbf{AI systems:} LLM tool orchestration, multi-agent pipelines, API integration, PyTorch.\\
+\textbf{Programming:} Python, C++, Rust, Solidity, SQL.\\
+\textbf{Systems and data:} FastAPI, SSE streaming, REST APIs, data pipelines, Supabase, Git.\\
+\textbf{Applied verification:} Certora (CVL), Halmos, Solidity SMTChecker.
+
+\section{Awards and Languages}
+
+\textbf{Awards:} Apart Research Fellowship (2026); Santander Academic Merit Scholarship
+(2024); CIN Scholarship (2023--2025); IMPA Summer Program (2023); Honorable Mention,
+Argentine Mathematical Olympiad (2017, 2019).\\
+\textbf{Languages:} Spanish --- native. English --- C1 (CEFR, self-assessed), used for
+technical writing and international research collaboration.
+
+\end{document}
